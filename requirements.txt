@@ -1,0 +1,33 @@
+# P3 NetTE reproducibility package — Python dependencies
+# Tested with Python 3.13 (see results JSON "local_state" for exact patch versions).
+#
+# ---- Core (required for the binned plug-in NetTE pipeline, the matched-lag
+#      benchmark, the Henon external benchmark, and all surrogate tests) ----
+numpy>=1.24
+scipy>=1.10          # scipy.stats — used by the surrogate-sensitivity script (IAAFT/block-shuffle)
+
+# ---- Figures (Fig1 / Fig2 regeneration) ----
+matplotlib>=3.6      # backend forced to "Agg" inside the figure scripts
+pandas>=1.5          # benchmark_te_reduced.py + figure_benchmark.py aggregation
+
+# ---- Field-standard KSG estimators (OPTIONAL — only for the cross-tool check) ----
+# These are NOT needed to reproduce the binned plug-in core claim.
+#
+# (a) IDTxl KSG (pip-installable; pure-Python Kraskov CMI is used directly):
+#     pip install idtxl
+#     Pin used in this study: IDTxl v1.6.0
+#     git revision 8d3dacfabe92715e69032310dcb043d9a46d01b9
+idtxl==1.6.0
+#
+# (b) JIDT KSG (NOT pip-only): requires a Java runtime + the JIDT jar.
+#     - Install a JRE/JDK (Java 8+; this study used Java 25.0.2).
+#     - Download JIDT and place infodynamics.jar on the classpath.
+#       JIDT: https://github.com/jlizier/jidt  (file: infodynamics.jar)
+#     - Then install the Python<->Java bridge:
+jpype1>=1.4
+#     The JIDT scripts import: infodynamics.measures.continuous.kraskov
+#     .TransferEntropyCalculatorKraskov  (resolved from infodynamics.jar).
+#
+# NOTE: On a machine WITHOUT a Java runtime, p3_jidt_significance.py and the
+# JIDT branch of the cross-tool check will not execute (the archived results
+# were produced on a machine with Java 25.0.2 present). IDTxl (pip) runs without Java.

@@ -1,0 +1,30 @@
+[selfcheck] te_u(u=1)==B.te OK (0.748423); henon finite=True
+  bins=6 done (101s)
+  bins=8 done (204s)
+  bins=12 done (315s)
+DONE 358.8 s
+  bins=6 independent   C=0.0: NetTE=+0.0010 sig=0.05
+  bins=6 x_drives_y    C=0.2: NetTE=+0.1485 sign_acc=1.00 sig=1.00
+  bins=6 y_drives_x    C=0.2: NetTE=-0.1485 sign_acc=1.00 sig=1.00
+  bins=6 x_drives_y    C=0.4: NetTE=+0.4761 sign_acc=1.00 sig=1.00
+  bins=6 y_drives_x    C=0.4: NetTE=-0.4761 sign_acc=1.00 sig=1.00
+  bins=6 x_drives_y    C=0.6: NetTE=+0.5470 sign_acc=1.00 sig=1.00
+  bins=6 y_drives_x    C=0.6: NetTE=-0.5470 sign_acc=1.00 sig=1.00
+  bins=8 independent   C=0.0: NetTE=-0.0000 sig=0.00
+  bins=8 x_drives_y    C=0.2: NetTE=+0.2236 sign_acc=1.00 sig=1.00
+  bins=8 y_drives_x    C=0.2: NetTE=-0.2236 sign_acc=1.00 sig=1.00
+  bins=8 x_drives_y    C=0.4: NetTE=+0.6090 sign_acc=1.00 sig=1.00
+  bins=8 y_drives_x    C=0.4: NetTE=-0.6090 sign_acc=1.00 sig=1.00
+  bins=8 x_drives_y    C=0.6: NetTE=+0.6579 sign_acc=1.00 sig=1.00
+  bins=8 y_drives_x    C=0.6: NetTE=-0.6579 sign_acc=1.00 sig=1.00
+  bins=12 independent   C=0.0: NetTE=-0.0005 sig=0.05
+  bins=12 x_drives_y    C=0.2: NetTE=+0.3658 sign_acc=1.00 sig=1.00
+  bins=12 y_drives_x    C=0.2: NetTE=-0.3658 sign_acc=1.00 sig=1.00
+  bins=12 x_drives_y    C=0.4: NetTE=+0.8122 sign_acc=1.00 sig=1.00
+  bins=12 y_drives_x    C=0.4: NetTE=-0.8122 sign_acc=1.00 sig=1.00
+  bins=12 x_drives_y    C=0.6: NetTE=+0.8657 sign_acc=1.00 sig=1.00
+  bins=12 y_drives_x    C=0.6: NetTE=-0.8657 sign_acc=1.00 sig=1.00
+  --- lag scan (X->Y, C=0.6, bins=8) ---
+   u=1: NetTE=+0.6579 sign_acc=1.00 sig=1.00
+   u=2: NetTE=+0.5015 sign_acc=1.00 sig=1.00
+   u=3: NetTE=+0.4525 sign_acc=1.00 sig=1.00

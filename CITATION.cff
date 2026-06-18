@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "A Directional Ritual Coupling Index via Net Transfer Entropy: code and fixed-seed reproducibility package"
+type: software
+authors:
+  - family-names: "Liang"
+    given-names: "Bingbing"
+    affiliation: "School of AI Engineering, Guangzhou College of Technology and Business; Faculty of Fine and Applied Arts, Khon Kaen University"
+    orcid: "https://orcid.org/0009-0007-5344-0594"
+version: "1.0.0"
+date-released: "2026-06-17"
+license: MIT
+keywords:
+  - transfer entropy
+  - net transfer entropy
+  - directional information flow
+  - surrogate significance
+  - lag matching
+  - reproducibility
+repository-code: "https://github.com/lbiceice/P3-NetTE-repro"
+doi: "10.5281/zenodo.20740380"
+abstract: >
+  Reproducibility package for a methodological proof of concept that upgrades a
+  Ritual Coupling Index from symmetric mutual information to directional net
+  transfer entropy (NetTE). Demonstrates that lag matching is a mandatory
+  preprocessing gate for directional NetTE, with a self-built binned plug-in
+  estimator, surrogate-based significance tests, a cross-tool KSG consistency
+  check (JIDT, IDTxl), and an independent coupled-Henon-map benchmark. Includes
+  all scripts, fixed-seed result files, and figures.

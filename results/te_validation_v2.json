@@ -1,0 +1,38 @@
+{
+  "estimator": "binned plug-in TE/MI(bins=8); 净方向 TE surrogate 显著性(循环移位 nperm=300); seed=42",
+  "scenarios": {
+    "sound_drives_body": {
+      "net_TE": 0.0723,
+      "net_TE_p": 0.6478,
+      "TE_s2b": 0.2668,
+      "TE_b2s": 0.1945,
+      "MI_symmetric": 0.0832,
+      "direction": "sound→body",
+      "significant": false
+    },
+    "body_drives_sound": {
+      "net_TE": -0.0573,
+      "net_TE_p": 0.8704,
+      "TE_s2b": 0.179,
+      "TE_b2s": 0.2363,
+      "MI_symmetric": 0.0865,
+      "direction": "body→sound",
+      "significant": false
+    },
+    "independent": {
+      "net_TE": -0.0055,
+      "net_TE_p": 0.402,
+      "TE_s2b": 0.0596,
+      "TE_b2s": 0.0651,
+      "MI_symmetric": 0.0107,
+      "direction": "none",
+      "significant": false
+    }
+  },
+  "VALIDATION": {
+    "directions_correct": true,
+    "coupled_significant": false,
+    "independent_not_significant": true,
+    "MI_symmetric_cannot_distinguish": true
+  }
+}

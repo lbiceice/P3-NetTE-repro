@@ -1,0 +1,41 @@
+{
+  "design": "binned plug-in NetTE at u=1 vs u=2 (lag-matched); cyclic-shift n_perm=2000; bins=8; n=3000; seed=42",
+  "scenarios": {
+    "sound_drives_body": {
+      "u1": {
+        "net_te_bits": 0.0723,
+        "cyclic_shift_p": 0.6872,
+        "sig_0.05": false
+      },
+      "u2": {
+        "net_te_bits": 0.3659,
+        "cyclic_shift_p": 0.0005,
+        "sig_0.05": true
+      }
+    },
+    "body_drives_sound": {
+      "u1": {
+        "net_te_bits": -0.067,
+        "cyclic_shift_p": 0.7936,
+        "sig_0.05": false
+      },
+      "u2": {
+        "net_te_bits": -0.3877,
+        "cyclic_shift_p": 0.0005,
+        "sig_0.05": true
+      }
+    },
+    "independent": {
+      "u1": {
+        "net_te_bits": -0.0097,
+        "cyclic_shift_p": 0.2834,
+        "sig_0.05": false
+      },
+      "u2": {
+        "net_te_bits": -0.0048,
+        "cyclic_shift_p": 0.6012,
+        "sig_0.05": false
+      }
+    }
+  }
+}

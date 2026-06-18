@@ -1,0 +1,49 @@
+{
+  "package": "P3_cross_tool_known_direction_benchmark_20260602",
+  "date": "2026-06-02",
+  "verdict": "local_cross_tool_gate_completed_external_benchmark_open",
+  "status_counts": {
+    "go": 1,
+    "conditional": 4,
+    "hold": 1,
+    "block": 1
+  },
+  "parameters": {
+    "n": 3000,
+    "lag": 2,
+    "coupling": 0.6,
+    "noise": 0.4,
+    "seed": 42,
+    "bins": 8,
+    "dead_zone": 0.02,
+    "binned_surrogate_nperm": 60,
+    "max_granger_lag": 4,
+    "max_xcorr_lag": 8
+  },
+  "method_accuracy": {
+    "Cross_correlation_lag_scan": 0.3333333333333333,
+    "Granger_min_p_lag_1_4": 0.3333333333333333,
+    "IDTxl_PythonKraskovCMI_direct": 0.6666666666666666,
+    "binned_plugin_NetTE": 1.0
+  },
+  "external_gate_status": "open",
+  "jidt_status": "blocked_java_runtime_unavailable",
+  "claim_boundary": "Same synthetic series across tools; useful for methods-baseline comparability. Does not close CauseMe, JIDT-backed Java, repository DOI, or field-data validation gates.",
+  "local_state": {
+    "python": "3.13.12",
+    "java": {
+      "path": "/usr/bin/java",
+      "available": false,
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "The operation couldn’t be completed. Unable to locate a Java Runtime.\nPlease visit http://www.java.com for information on installing Java."
+    },
+    "idtxl_root": "/Users/vincent/Documents/顶刊论文工作流搭建/external_tools_20260531/IDTxl",
+    "idtxl_git_revision": "8d3dacfabe92715e69032310dcb043d9a46d01b9"
+  },
+  "figure": {
+    "png": "/Users/vincent/Documents/顶刊论文工作流搭建/P3_cross_tool_known_direction_benchmark_20260602/figure_p3_cross_tool_known_direction_benchmark_20260602.png",
+    "pdf": "/Users/vincent/Documents/顶刊论文工作流搭建/P3_cross_tool_known_direction_benchmark_20260602/figure_p3_cross_tool_known_direction_benchmark_20260602.pdf",
+    "svg": "/Users/vincent/Documents/顶刊论文工作流搭建/P3_cross_tool_known_direction_benchmark_20260602/figure_p3_cross_tool_known_direction_benchmark_20260602.svg"
+  }
+}

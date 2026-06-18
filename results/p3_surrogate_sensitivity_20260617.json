@@ -1,0 +1,176 @@
+{
+  "design": "Surrogate-method robustness for the matched-lag (u=ℓ=2) binned plug-in NetTE. Same generator & estimator as p3_binned_lag_check.py (single source of truth, bitwise-reproduced in part_A_reproduction). Three surrogate nulls on the SAME series, source-only surrogation, two-sided add-one p on |NetTE|.",
+  "settings": {
+    "n": 3000,
+    "bins": 8,
+    "coup": 0.6,
+    "noise": 0.4,
+    "lag_ell": 2,
+    "matched_u": 2,
+    "alpha": 0.05,
+    "n_perm": 2000,
+    "surrogate_seed": 20260617,
+    "series_seed_per_scenario": 42,
+    "block_shuffle_n_blocks": 12,
+    "iaaft_iters": 200
+  },
+  "part_A_reproduction": {
+    "note": "Bitwise replay of p3_binned_lag_check.py shared-rng draw order (n_perm=2000, seed=42); asserts equality with the PUBLISHED _science/p3_binned_lag_check.json u=2 values. No published number is altered.",
+    "asserts": {
+      "sound_drives_body": {
+        "reproduced": {
+          "net_te_bits": 0.3659,
+          "cyclic_shift_p": 0.0005,
+          "sig_0.05": true
+        },
+        "published": {
+          "net_te_bits": 0.3659,
+          "cyclic_shift_p": 0.0005,
+          "sig_0.05": true
+        },
+        "match_netTE": true,
+        "match_p": true,
+        "match_sig": true
+      },
+      "body_drives_sound": {
+        "reproduced": {
+          "net_te_bits": -0.3877,
+          "cyclic_shift_p": 0.0005,
+          "sig_0.05": true
+        },
+        "published": {
+          "net_te_bits": -0.3877,
+          "cyclic_shift_p": 0.0005,
+          "sig_0.05": true
+        },
+        "match_netTE": true,
+        "match_p": true,
+        "match_sig": true
+      },
+      "independent": {
+        "reproduced": {
+          "net_te_bits": -0.0048,
+          "cyclic_shift_p": 0.6012,
+          "sig_0.05": false
+        },
+        "published": {
+          "net_te_bits": -0.0048,
+          "cyclic_shift_p": 0.6012,
+          "sig_0.05": false
+        },
+        "match_netTE": true,
+        "match_p": true,
+        "match_sig": true
+      }
+    }
+  },
+  "part_B_three_null_comparison": {
+    "sound_drives_body": {
+      "net_te_bits": 0.3659,
+      "obs_sign": 1,
+      "true_sign": 1,
+      "methods": {
+        "cyclic_shift": {
+          "net_te_bits": 0.3659,
+          "p": 0.0005,
+          "sign": 1,
+          "sign_correct": true,
+          "significant": true
+        },
+        "block_shuffle": {
+          "net_te_bits": 0.3659,
+          "p": 0.0005,
+          "sign": 1,
+          "sign_correct": true,
+          "significant": true
+        },
+        "iaaft": {
+          "net_te_bits": 0.3659,
+          "p": 0.0005,
+          "sign": 1,
+          "sign_correct": true,
+          "significant": true
+        }
+      },
+      "all_agree_sign": true,
+      "all_agree_significance": true,
+      "significance_verdicts": {
+        "cyclic_shift": true,
+        "block_shuffle": true,
+        "iaaft": true
+      }
+    },
+    "body_drives_sound": {
+      "net_te_bits": -0.3659,
+      "obs_sign": -1,
+      "true_sign": -1,
+      "methods": {
+        "cyclic_shift": {
+          "net_te_bits": -0.3659,
+          "p": 0.0005,
+          "sign": -1,
+          "sign_correct": true,
+          "significant": true
+        },
+        "block_shuffle": {
+          "net_te_bits": -0.3659,
+          "p": 0.0005,
+          "sign": -1,
+          "sign_correct": true,
+          "significant": true
+        },
+        "iaaft": {
+          "net_te_bits": -0.3659,
+          "p": 0.0005,
+          "sign": -1,
+          "sign_correct": true,
+          "significant": true
+        }
+      },
+      "all_agree_sign": true,
+      "all_agree_significance": true,
+      "significance_verdicts": {
+        "cyclic_shift": true,
+        "block_shuffle": true,
+        "iaaft": true
+      }
+    },
+    "independent": {
+      "net_te_bits": -0.013,
+      "obs_sign": -1,
+      "true_sign": 0,
+      "methods": {
+        "cyclic_shift": {
+          "net_te_bits": -0.013,
+          "p": 0.1064,
+          "sign": -1,
+          "sign_correct": null,
+          "significant": false
+        },
+        "block_shuffle": {
+          "net_te_bits": -0.013,
+          "p": 0.1499,
+          "sign": -1,
+          "sign_correct": null,
+          "significant": false
+        },
+        "iaaft": {
+          "net_te_bits": -0.013,
+          "p": 0.079,
+          "sign": -1,
+          "sign_correct": null,
+          "significant": false
+        }
+      },
+      "all_agree_sign": true,
+      "all_agree_significance": true,
+      "significance_verdicts": {
+        "cyclic_shift": false,
+        "block_shuffle": false,
+        "iaaft": false
+      }
+    }
+  },
+  "overall_all_methods_agree": true,
+  "interpretation": "If all three nulls agree on sign and significance, the directional conclusion is robust to surrogate choice. If they disagree, this is reported honestly and strengthens the sign-only, matched-lag, calibrated-null caution."
+}

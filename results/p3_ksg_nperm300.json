@@ -1,0 +1,123 @@
+{
+  "note": "Direct audit using IDTxl v1.6.0 PythonKraskovCMI. This reduces the discretisation-artifact concern but is not a full JIDT-backed IDTxl network-inference run.",
+  "headline_parameters": {
+    "n": 3000,
+    "synthetic_lag": 2,
+    "coupling": 0.6,
+    "noise": 0.4,
+    "seed": 42
+  },
+  "estimator": {
+    "toolkit": "IDTxl",
+    "class": "PythonKraskovCMI",
+    "kraskov_k": 4,
+    "base": 2,
+    "normalise": true,
+    "noise_level": 1e-08,
+    "knn_finder": "scipy_kdtree"
+  },
+  "surrogate": {
+    "type": "cyclic_shift_on_source",
+    "nperm": 300,
+    "lag": 2,
+    "p_value": "add-one two-sided on |NetTE|"
+  },
+  "rows": [
+    {
+      "scenario": "sound_drives_body",
+      "expected_direction": "sound→body",
+      "lags": [
+        {
+          "lag": 1,
+          "netTE_idtxl_pythonkraskov": 0.05454296796054939,
+          "direction": "sound→body",
+          "matches_expected": true
+        },
+        {
+          "lag": 2,
+          "netTE_idtxl_pythonkraskov": 0.5311167706640125,
+          "direction": "sound→body",
+          "matches_expected": true,
+          "cyclic_shift_p_nperm_300": 0.0033222591362126247
+        },
+        {
+          "lag": 3,
+          "netTE_idtxl_pythonkraskov": 0.06611739728977106,
+          "direction": "sound→body",
+          "matches_expected": true
+        }
+      ]
+    },
+    {
+      "scenario": "body_drives_sound",
+      "expected_direction": "body→sound",
+      "lags": [
+        {
+          "lag": 1,
+          "netTE_idtxl_pythonkraskov": -0.09251739223012079,
+          "direction": "body→sound",
+          "matches_expected": true
+        },
+        {
+          "lag": 2,
+          "netTE_idtxl_pythonkraskov": -0.5301463803251811,
+          "direction": "body→sound",
+          "matches_expected": true,
+          "cyclic_shift_p_nperm_300": 0.0033222591362126247
+        },
+        {
+          "lag": 3,
+          "netTE_idtxl_pythonkraskov": -0.059691574974351125,
+          "direction": "body→sound",
+          "matches_expected": true
+        }
+      ]
+    },
+    {
+      "scenario": "independent",
+      "expected_direction": "none",
+      "lags": [
+        {
+          "lag": 1,
+          "netTE_idtxl_pythonkraskov": -0.037680609249676256,
+          "direction": "body→sound",
+          "matches_expected": false
+        },
+        {
+          "lag": 2,
+          "netTE_idtxl_pythonkraskov": -0.008138238692195035,
+          "direction": "none",
+          "matches_expected": true,
+          "cyclic_shift_p_nperm_300": 0.6943521594684385
+        },
+        {
+          "lag": 3,
+          "netTE_idtxl_pythonkraskov": -0.010682261143180855,
+          "direction": "none",
+          "matches_expected": true
+        }
+      ]
+    }
+  ],
+  "local_state": {
+    "python": "3.13.12",
+    "java": {
+      "path": "/usr/bin/java",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "The operation couldn’t be completed. Unable to locate a Java Runtime.\nPlease visit http://www.java.com for information on installing Java.",
+      "available": false
+    },
+    "javac": {
+      "path": "/usr/bin/javac",
+      "returncode": 1,
+      "stdout": "",
+      "stderr": "The operation couldn’t be completed. Unable to locate a Java Runtime.\nPlease visit http://www.java.com for information on installing Java.",
+      "available": false
+    },
+    "idtxl_git_revision": "8d3dacfabe92715e69032310dcb043d9a46d01b9",
+    "idtxl_source": "https://github.com/pwollstadt/IDTxl tag v1.6.0 cloned locally",
+    "jidt_status": "not_executed_at_this_runtime_SUPERSEDED",
+    "jidt_status_note": "At the time THIS file was produced no Java runtime was installed, so the JIDT estimator was not run here (this file is the IDTxl PythonKraskovCMI audit only). JIDT was SUBSEQUENTLY executed successfully against the same synthetic series after installing openjdk (Java 25.0.2); see p3_jidt_significance.json (JIDT net-TE +0.5223/-0.5925, cyclic-shift p=0.0033, plus the honest true-zero divergence p=0.0332). The 'java unavailable' probe above reflects this file's run time only and must NOT be read as 'JIDT could not be run for this paper'."
+  }
+}

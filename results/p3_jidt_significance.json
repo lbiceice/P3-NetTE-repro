@@ -1,0 +1,27 @@
+{
+  "estimator": "JIDT TransferEntropyCalculatorKraskov",
+  "java": "25.0.2",
+  "surrogate": "cyclic_shift_on_source",
+  "n_perm": 300,
+  "seed": 42,
+  "scenarios": {
+    "sound_drives_body": {
+      "truth": "sound_to_body",
+      "net_te_bits": 0.5223,
+      "cyclic_shift_p": 0.0033,
+      "significant_0.05": true
+    },
+    "body_drives_sound": {
+      "truth": "body_to_sound",
+      "net_te_bits": -0.5925,
+      "cyclic_shift_p": 0.0033,
+      "significant_0.05": true
+    },
+    "independent": {
+      "truth": "none",
+      "net_te_bits": -0.0498,
+      "cyclic_shift_p": 0.0332,
+      "significant_0.05": true
+    }
+  }
+}

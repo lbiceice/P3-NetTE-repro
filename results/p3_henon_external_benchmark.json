@@ -1,0 +1,351 @@
+{
+  "note": "Independent-system validation: canonical unidirectional coupled Hénon maps (Schreiber 2000 family), NOT the authors' own generator. Same binned plug-in NetTE estimator + cyclic-shift surrogate; te_u(u=1)==benchmark_te.te asserted. Matched source-target lag u=1 (coupling x1(t)->y1(t+1)). Pre-registered: X->Y NetTE>0 & sig; Y->X NetTE<0; independent ≈0 not sig. No value hand-edited.",
+  "system": "coupled_henon_unidirectional",
+  "n": 3000,
+  "burn": 1000,
+  "n_seeds": 20,
+  "nperm": 300,
+  "alpha": 0.05,
+  "matched_lag_u": 1,
+  "rows": [
+    {
+      "kind": "independent",
+      "C": 0.0,
+      "bins": 6,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": 0.0009893402166075908,
+      "netTE_ci": [
+        -0.005129245846838279,
+        0.007869226940369152
+      ],
+      "sign_accuracy": null,
+      "frac_significant": 0.05
+    },
+    {
+      "kind": "x_drives_y",
+      "C": 0.2,
+      "bins": 6,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": 0.14845473053372543,
+      "netTE_ci": [
+        0.13139150184386322,
+        0.17124579013901975
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "y_drives_x",
+      "C": 0.2,
+      "bins": 6,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": -0.14845473053372543,
+      "netTE_ci": [
+        -0.17124579013901975,
+        -0.13139150184386322
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "x_drives_y",
+      "C": 0.4,
+      "bins": 6,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": 0.47605689900168124,
+      "netTE_ci": [
+        0.45023351955475616,
+        0.5023905564165191
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "y_drives_x",
+      "C": 0.4,
+      "bins": 6,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": -0.47605689900168124,
+      "netTE_ci": [
+        -0.5023905564165191,
+        -0.4502335195547562
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "x_drives_y",
+      "C": 0.6,
+      "bins": 6,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": 0.5470281403630841,
+      "netTE_ci": [
+        0.4838382974831891,
+        0.5912831723604148
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "y_drives_x",
+      "C": 0.6,
+      "bins": 6,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": -0.5470281403630841,
+      "netTE_ci": [
+        -0.5912831723604148,
+        -0.48383829748318913
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "independent",
+      "C": 0.0,
+      "bins": 8,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": -3.401806593260684e-05,
+      "netTE_ci": [
+        -0.008893387377750157,
+        0.007272587977061463
+      ],
+      "sign_accuracy": null,
+      "frac_significant": 0.0
+    },
+    {
+      "kind": "x_drives_y",
+      "C": 0.2,
+      "bins": 8,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": 0.2235706214013363,
+      "netTE_ci": [
+        0.20751676929743076,
+        0.24358988819068
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "y_drives_x",
+      "C": 0.2,
+      "bins": 8,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": -0.2235706214013363,
+      "netTE_ci": [
+        -0.24358988819068003,
+        -0.2075167692974308
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "x_drives_y",
+      "C": 0.4,
+      "bins": 8,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": 0.608968627331375,
+      "netTE_ci": [
+        0.5804720636881353,
+        0.640546669121842
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "y_drives_x",
+      "C": 0.4,
+      "bins": 8,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": -0.608968627331375,
+      "netTE_ci": [
+        -0.640546669121842,
+        -0.5804720636881353
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "x_drives_y",
+      "C": 0.6,
+      "bins": 8,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": 0.6579114977358891,
+      "netTE_ci": [
+        0.5538098781988366,
+        0.7329054146742247
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "y_drives_x",
+      "C": 0.6,
+      "bins": 8,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": -0.6579114977358891,
+      "netTE_ci": [
+        -0.7329054146742247,
+        -0.5538098781988366
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "independent",
+      "C": 0.0,
+      "bins": 12,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": -0.0004635153450887261,
+      "netTE_ci": [
+        -0.021185201006547916,
+        0.016189104121112213
+      ],
+      "sign_accuracy": null,
+      "frac_significant": 0.05
+    },
+    {
+      "kind": "x_drives_y",
+      "C": 0.2,
+      "bins": 12,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": 0.36580777516462637,
+      "netTE_ci": [
+        0.3458056026585382,
+        0.3958266908060947
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "y_drives_x",
+      "C": 0.2,
+      "bins": 12,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": -0.36580777516462637,
+      "netTE_ci": [
+        -0.3958266908060948,
+        -0.3458056026585382
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "x_drives_y",
+      "C": 0.4,
+      "bins": 12,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": 0.8121686313804917,
+      "netTE_ci": [
+        0.7814460441767549,
+        0.8369039032638066
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "y_drives_x",
+      "C": 0.4,
+      "bins": 12,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": -0.8121686313804917,
+      "netTE_ci": [
+        -0.8369039032638066,
+        -0.7814460441767549
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "x_drives_y",
+      "C": 0.6,
+      "bins": 12,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": 0.8657169050170491,
+      "netTE_ci": [
+        0.7603989463556541,
+        0.9598917694529459
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "y_drives_x",
+      "C": 0.6,
+      "bins": 12,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": -0.8657169050170491,
+      "netTE_ci": [
+        -0.9598917694529459,
+        -0.7603989463556542
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    }
+  ],
+  "lag_scan_Ceq0p6_bins8": [
+    {
+      "kind": "x_drives_y",
+      "C": 0.6,
+      "bins": 8,
+      "u": 1,
+      "seeds": 20,
+      "netTE_mean": 0.6579114977358891,
+      "netTE_ci": [
+        0.5538098781988366,
+        0.7329054146742247
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "x_drives_y",
+      "C": 0.6,
+      "bins": 8,
+      "u": 2,
+      "seeds": 20,
+      "netTE_mean": 0.5014946748299611,
+      "netTE_ci": [
+        0.3878849787068297,
+        0.5847750724767534
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    },
+    {
+      "kind": "x_drives_y",
+      "C": 0.6,
+      "bins": 8,
+      "u": 3,
+      "seeds": 20,
+      "netTE_mean": 0.4525303155115368,
+      "netTE_ci": [
+        0.3970423858590792,
+        0.48998001296578586
+      ],
+      "sign_accuracy": 1.0,
+      "frac_significant": 1.0
+    }
+  ],
+  "elapsed_sec": 358.8
+}
